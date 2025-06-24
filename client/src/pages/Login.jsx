@@ -1,12 +1,8 @@
 import React from "react";
-
-const Login = () => {
-  return (
-    <div>
-      <h1>Login Page</h1>
-      <p>Login with email/password or Google/Microsoft</p>
-    </div>
-  );
-};
-
+const Login = () => (
+  <div>
+    <h1>Login Page</h1>
+    <p>Welcome back! Login with your email or OAuth options.</p>
+  </div>
+);
 export default Login;

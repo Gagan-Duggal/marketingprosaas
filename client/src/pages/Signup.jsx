@@ -1,12 +1,8 @@
 import React from "react";
-
-const Signup = () => {
-  return (
-    <div>
-      <h1>Signup Page</h1>
-      <p>Select your role (Admin, Agency, Brand) and register</p>
-    </div>
-  );
-};
-
+const Signup = () => (
+  <div>
+    <h1>Signup Page</h1>
+    <p>Create an account and choose your role (Brand, Agency, Admin).</p>
+  </div>
+);
 export default Signup;
